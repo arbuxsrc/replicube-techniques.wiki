@@ -26,3 +26,8 @@ To get best outcomes speed wise, without changing size:
 * Use the most likely failure conditions first for any And operators
 * Use the most likely passing conditions first for any Or operators 
 
+## Working with infinities
+
+With copious amounts of 0-value coordinates, get to know how lua deals within infinite values
+
+* Wrapping a +inf/-inf in a sign() function will return 1 for +inf and -1 for -inf so will change the shape from blanks (where the infinities are calculated) to values again (1,-1)
