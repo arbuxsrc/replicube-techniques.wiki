@@ -11,7 +11,7 @@ if x > 0 and y < 1 then return 2 else return 3 end -- tokens: 15, speed: 4.429
 is equivalent to:
 
 ```lua
-return x > 0 and y < 1 and 2 or 3 end -- tokens: 12, speed: 4.673
+return x > 0 and y < 1 and 2 or 3 -- tokens: 12, speed: 4.673
 ```
 
 ## Short Circuit evaluation
