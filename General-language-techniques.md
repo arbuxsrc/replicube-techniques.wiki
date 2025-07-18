@@ -43,3 +43,22 @@ if x==0 and y==0 and z==0 then print (_VERSION) end
 ```
 <img width="1366" height="202" alt="CleanShot 2025-07-18 at 21 31 20@2x" src="https://github.com/user-attachments/assets/fe1e306b-9a70-4f7f-8271-ac56a9540df8" />
 
+## Using functions
+
+Functions are relatively expensive to use. The minimum size for a function declaration is 6 and a minimum size for calling of 2.
+Function declarations and function calls also cause a slowdown of speed. 
+
+That said, repeated calculations may offset the size rather than a copy and paste.
+
+```lua
+function a(_x,_y,_z) return _x*_y*_z end
+return a(z,y,x);
+```
+
+For Replicube, use local in front of the function declaration for slightly faster performance, but with 1 code size tradeoff
+
+```lua
+local function a() return 1 end
+return a()
+```
+
