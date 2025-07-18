@@ -14,7 +14,7 @@ is equivalent to:
 return x > 0 and y < 1 and 2 or 3 -- tokens: 12, speed: 4.673
 ```
 
-## Short Circuit evaluation
+## Short Circuit And and Or evaluation
 
 Lua has short circuit logic for and and or so will only evaluate the necessary parts of the equation. Changing the order of the x any y checks above keeps the same speed, but speeds up the evaluation:
 
@@ -25,6 +25,30 @@ if y < 1 and x > 0 then return 2 else return 3 end -- tokens: 15, speed: 4.571
 To get best outcomes speed wise, without changing size:
 * Use the most likely failure conditions first for any And operators
 * Use the most likely passing conditions first for any Or operators 
+
+## If you must then elseif short circuit
+
+Elseif is a built in short circuit operator for steps that shouldn't overlap.
+
+In the following code, x==-y will only be evaluated if x==y is not evaluated. The speed is 4.980 for this versioon
+
+```lua
+if x==y then
+	return 1
+elseif x==-y then
+	return 2
+end
+```
+
+Note that the following is slower (speed:5.122. This is because there is one extra command to be processed "-" in "x==-y" in each pass.
+```lua
+if x==-y then
+	return 2
+elseif x==y then
+	return 1
+end
+```
+
 
 ## Working with nil
 
