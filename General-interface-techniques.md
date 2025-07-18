@@ -1,5 +1,3 @@
-# General Interface Techniques
-
 * Take regular breaks to rest your brain. Real life is not made of voxels.
 * Yellow stickies are great for making general notes, but use comments for individual solutions
 * Hover over the colours at the bottom of the editor to get the constant names for each of the colours:
