@@ -11,6 +11,19 @@ Complex logic / explanations can be included in comments in the solution without
 ]]--
 ```
 
+## Debugging
+
+You can get debug information by using the print function:
+```lua
+print(x*y)
+```
+
+and if you want info on a specific cell, you can get this using a basic if statement
+
+```lua
+if x==0 and y==0 and z==0 then print("whatever you want") end
+```
+
 ## Removing If Then End tokens
 
 Not particularly great for speed, but Lua has a short cut
