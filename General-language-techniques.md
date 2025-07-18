@@ -31,3 +31,15 @@ To get best outcomes speed wise, without changing size:
 With copious amounts of 0-value coordinates, get to know how lua deals within infinite values
 
 * Wrapping a +inf/-inf in a sign() function will return 1 for +inf and -1 for -inf so will change the shape from blanks (where the infinities are calculated) to values again (1,-1)
+
+## Get the LUA version
+
+While not exposed, standard Lua functionality, including a default import of the math library, is available in the interface.
+
+For example, the following script prints out the Lua version in the debug window
+
+```lua
+if x==0 and y==0 and z==0 then print (_VERSION) end
+```
+<img width="1366" height="202" alt="CleanShot 2025-07-18 at 21 31 20@2x" src="https://github.com/user-attachments/assets/fe1e306b-9a70-4f7f-8271-ac56a9540df8" />
+
