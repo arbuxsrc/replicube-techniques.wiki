@@ -110,3 +110,10 @@ You can use binary and shift operators on values. Just be wary that you will get
 
 It's still worth knowing binary operators, but be careful using them on -ve numbers
 
+## Use Floor Division
+
+The following enables rounding to the floor (smaller integer) for division:
+
+```lua
+return x//2
+```
