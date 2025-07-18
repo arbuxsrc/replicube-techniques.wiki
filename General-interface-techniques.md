@@ -1,6 +1,8 @@
 * Take regular breaks to rest your brain. Real life is not made of voxels.
 
 ## The Main Interface
+
+### Yellow Stickies
 * Yellow stickies are great for making general notes, but use comments for individual solutions
 
 ## While Developing a Solution
