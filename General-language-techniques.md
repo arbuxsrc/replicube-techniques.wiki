@@ -123,6 +123,7 @@ You can use binary and shift operators on values. Just be wary that you will get
 
 It's still worth knowing binary operators, but be careful using them on -ve numbers
 
+
 ## Use Floor Division
 
 The following enables rounding to the floor (smaller integer) for division:
@@ -130,3 +131,26 @@ The following enables rounding to the floor (smaller integer) for division:
 ```lua
 return x//2
 ```
+
+## Use modulus to get alternating patterns
+```
+return x%2
+```
+
+What's cool: the % sign doesn't care about the sign of the left hand value. The sign of the result will be based on the right hand side (which can be negative or positive)
+
+## Use xor to flick between two numbers
+
+```lua
+--Alternates between two green colours
+return  10 ~ (x % 2)
+```
+
+<img width="678" height="674" alt="CleanShot 2025-07-18 at 23 05 18@2x" src="https://github.com/user-attachments/assets/8f66adaf-7b9b-4c82-bc31-8214703b5f61" />
+
+```lua
+-- Alternates between colours 10 (light green) and 14 (light blue)
+return  10 ~ 4*(x % 2)
+```
+<img width="692" height="668" alt="CleanShot 2025-07-18 at 23 06 39@2x" src="https://github.com/user-attachments/assets/7cf68b5f-6c5e-439a-b7aa-b08ffd1f29fd" />
+
