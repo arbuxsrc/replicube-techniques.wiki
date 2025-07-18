@@ -26,6 +26,13 @@ To get best outcomes speed wise, without changing size:
 * Use the most likely failure conditions first for any And operators
 * Use the most likely passing conditions first for any Or operators 
 
+## Working with nil
+
+The preference is not to. 
+* Returning nil from the code is the same as returning 0
+* nil can't have math functions performed on them so require additional steps (performance and size issue) to check and convert
+* nil breaks the <test> and <value-if-true> or <value-if-false> functionality
+
 ## Working with infinities
 
 With copious amounts of 0-value coordinates, get to know how lua deals within infinite values
