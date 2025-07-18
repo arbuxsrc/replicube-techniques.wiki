@@ -69,3 +69,9 @@ local function a() return 1 end
 return a()
 ```
 
+## They're all just 64-bit numbers
+
+You can use binary and shift operators on values. Just be wary that you will get a code-size hit if you use numbers > 16 in your code.
+
+It's still worth knowing binary operators, but be careful using them on -ve numbers
+
