@@ -17,3 +17,4 @@
 
 <img width="1782" height="234" alt="CleanShot 2025-07-18 at 20 24 57@2x" src="https://github.com/user-attachments/assets/50958aaf-c8f9-4454-aca8-44d0709ea596" />
 
+* Copy and paste works to notepad/notes. This will allow you to save code blocks.
