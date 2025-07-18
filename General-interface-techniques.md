@@ -22,7 +22,7 @@ Don't miss out on code tabs.
 * The Add Code Tab allows new tabs to be added. The new tab will be populated with the starting setup for the puzzle.
 * Right click on a tab to rename or delete the tab.
 
-<img width="1782" height="234" alt="CleanShot 2025-07-18 at 20 24 57@2x" src="https://github.com/user-attachments/assets/50958aaf-c8f9-4454-aca8-44d0709ea596" />
+<img width="1782" height="122" alt="CleanShot 2025-07-18 at 20 24 57@2x" src="https://github.com/user-attachments/assets/50958aaf-c8f9-4454-aca8-44d0709ea596" />
 
 ### Copy and Paste solutions
 Copy and paste works to notepad/notes. This will allow you to save code blocks.
