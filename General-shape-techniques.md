@@ -1,4 +1,4 @@
-## Color indexes
+## Color index
 * Colors <=0 represent a blank voxel
 * Colours 1-16 are also represented by colour constants
 * Colours 17 and up are repeats of Colours 1-16
