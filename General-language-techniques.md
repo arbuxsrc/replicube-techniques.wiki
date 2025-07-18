@@ -1,5 +1,16 @@
 There are a number of techniques that help reduce size and/or speed for your solutions.
 
+## Comments cost nothing for speed or size
+
+Complex logic / explanations can be included in comments in the solution without impacting speed or size.
+```lua
+-- Single line comment
+
+--[[
+     Multi-line comment
+]]--
+```
+
 ## Removing If Then End tokens
 
 Not particularly great for speed, but Lua has a short cut
