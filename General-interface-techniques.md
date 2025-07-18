@@ -1,4 +1,4 @@
-* Take regular breaks to rest your brain. Real life is not made of voxels.
+Take regular breaks to rest your brain. Real life is not made of voxels.
 
 ## The Main Interface
 
