@@ -21,4 +21,21 @@ return ~x==y-1
 return sign(x-y)
 ```
 
+## Diagonal Bars
+<img width="676" height="674" alt="CleanShot 2025-07-18 at 21 02 29@2x" src="https://github.com/user-attachments/assets/d62728f3-b5f3-4cd9-8d3b-0976d4a44538" />
 
+```lua
+return sign(x*y)
+```
+
+Use the following to change the sides of the bars:
+```lua
+return sign(x*-y)
+```
+
+## Corner bricks
+<img width="748" height="706" alt="CleanShot 2025-07-18 at 21 04 22@2x" src="https://github.com/user-attachments/assets/7e631707-4811-4761-b067-72090da7a0f9" />
+
+```lua
+return sign(x*y*z)
+```
