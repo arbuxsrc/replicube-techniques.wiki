@@ -8,7 +8,7 @@ Complex logic / explanations can be included in comments in the solution without
 
 --[[
      Multi-line comment
-]]--
+]]
 ```
 
 ## Debugging
