@@ -1,3 +1,11 @@
+## returning errors will leave the voxel blank.
+The following will return an error as it results in divide by 0 error:
+```lua
+return sign(x/x)
+```
+<img width="714" height="732" alt="CleanShot 2025-07-18 at 21 13 43@2x" src="https://github.com/user-attachments/assets/57edb566-43a2-40f4-bdd5-526de32a63df" />
+
+
 ## Steps - positive x down to negative x
 <img width="738" height="682" alt="CleanShot 2025-07-18 at 21 01 36@2x" src="https://github.com/user-attachments/assets/386978ee-0bd7-41f7-a7c5-df7b229990a6" />
 
