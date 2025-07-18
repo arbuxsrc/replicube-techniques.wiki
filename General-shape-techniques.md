@@ -21,7 +21,7 @@ return ~x==y-1
 return sign(x-y)
 ```
 
-## Diagonal Bars
+## Diagonally parallel Bars
 <img width="676" height="674" alt="CleanShot 2025-07-18 at 21 02 29@2x" src="https://github.com/user-attachments/assets/d62728f3-b5f3-4cd9-8d3b-0976d4a44538" />
 
 ```lua
@@ -33,9 +33,24 @@ Use the following to change the sides of the bars:
 return sign(x*-y)
 ```
 
+## Diagonally parallel 3-cubes
+<img width="708" height="732" alt="CleanShot 2025-07-18 at 21 09 13@2x" src="https://github.com/user-attachments/assets/7be9134a-d08e-4e57-a9f5-bd981cbe4471" />
+```lua
+return sign(sqrt(x*y*z*z))
+```
+
 ## Corner bricks
 <img width="748" height="706" alt="CleanShot 2025-07-18 at 21 04 22@2x" src="https://github.com/user-attachments/assets/7e631707-4811-4761-b067-72090da7a0f9" />
 
 ```lua
 return sign(x*y*z)
+```
+
+## 3 voxel side block
+
+<img width="720" height="682" alt="CleanShot 2025-07-18 at 21 08 00@2x" src="https://github.com/user-attachments/assets/72ce6048-f5c4-4488-b18a-d45c4781e3f8" />
+
+
+```lua
+return sqrt(x)
 ```
