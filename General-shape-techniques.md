@@ -3,7 +3,9 @@
 * Colours 1-16 are also represented by colour constants
 * Colours 17 and up are repeats of Colours 1-16
 
-The basic colour constants are:
+<img width="1762" height="112" alt="CleanShot 2025-07-18 at 22 14 49@2x" src="https://github.com/user-attachments/assets/cc9172fe-91c1-49f1-a2a8-27d88802b4e7" />
+
+The basic colour constants are listed (binary first):
 * 00000 : 0x00 : blank
 * 00001 : 0x10 : WHITE
 * 00010 : 0x02 : GREY
