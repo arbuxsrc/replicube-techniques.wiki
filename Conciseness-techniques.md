@@ -24,3 +24,16 @@ is the same as the script below. This is because and runs with a higher preceden
 ```lua
 return x == 0 or y==3 and z>4
 ```
+
+## Checking if any of x, y, z are on the centreline
+
+The simple way, readable way:
+```lua
+if x==0 or y==0 or z==0 then return 1 end -- code size 16
+```
+
+As 0 times anything is 0 and the centre line is at 0
+
+```lua
+return x*y*z==0 -- code size 8
+```
